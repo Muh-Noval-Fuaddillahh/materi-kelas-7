@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bab 7: Analisis Data Sederhana</title>
+    <!-- 1. Memuat Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+
+    <!-- ==== Navbar (Bagian Atas) ==== -->
+    <nav class="bg-blue-600 text-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold">Informatika Kelas 7</a>
+            
+            <!-- Menu untuk Desktop -->
+            <div class="hidden md:flex space-x-6">
+                <a href="index.html" class="hover:text-blue-200">Home</a>
+                <a href="index.html#semester1" class="hover:text-blue-200">Semester 1</a>
+                <a href="index.html#semester2" class="hover:text-blue-200">Semester 2</a>
+            </div>
+
+            <!-- Tombol Menu Mobile (Hamburger) -->
+            <button id="menu-btn" class="md:hidden focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- Menu Mobile (Tersembunyi Awalnya) -->
+        <div id="mobile-menu" class="md:hidden hidden px-6 pb-4 space-y-2">
+            <a href="index.html" class="block hover:text-blue-200">Home</a>
+            <a href="index.html#semester1" class="block hover:text-blue-200">Semester 1</a>
+            <a href="index.html#semester2" class="block hover:text-blue-200">Semester 2</a>
+        </div>
+    </nav>
+
+    <!-- ==== Konten Utama ==== -->
+    <main class="container mx-auto px-6 py-12">
+        
+        <!-- Judul Halaman Materi -->
+        <header class="mb-10">
+            <h1 class="text-4xl font-bold text-gray-800 mb-3">Bab 7: Analisis Data Sederhana 📊</h1>
+            <p class="text-xl text-gray-600">
+                Selamat datang di Semester 2! Sekarang kita akan belajar bagaimana mengubah data yang berantakan menjadi informasi yang berguna.
+            </p>
+            <p class="text-lg text-gray-600 mt-2">
+                Analisis Data adalah cara kita menjadi "detektif" yang mencari tahu arti tersembunyi dari angka dan teks.
+            </p>
+        </header>
+
+        <!-- Garis Pemisah -->
+        <hr class="border-gray-300 mb-10">
+
+        <div class="space-y-10">
+
+            <!-- 1. Apa itu Data? -->
+            <section class="bg-white p-6 md:p-8 rounded-lg shadow-lg">
+                <h2 class="text-2xl md:text-3xl font-bold text-blue-700 mb-4">A. Apa itu Data?</h2>
+                <div class="flex flex-col md:flex-row md:space-x-8 items-center">
+                    <div class="w-full md:w-1/3 mb-4 md:mb-0 flex-shrink-0">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhKr3fJUrZeOq50D2SyGVWQ9dbsx0cijFN3Q&s" 
+                             alt="Gambar placeholder kumpulan data mentah" 
+                             class="rounded-lg shadow-md w-full h-auto object-cover">
+                    </div>
+                    <div class="w-full md:w-2/3">
+                        <p class="text-gray-700 leading-relaxed text-base md:text-lg">
+                            <strong>Data</strong> adalah kumpulan fakta mentah. Data bisa berupa angka, teks, atau gambar yang belum diolah.
+                        </p>
+                        <p class="text-gray-700 leading-relaxed text-base md:text-lg mt-2">
+                            Data itu seperti potongan puzzle yang acak. Sendirian, dia tidak punya banyak arti.
+                        </p>
+                        <ul class="list-disc list-inside mt-3 text-gray-600 space-y-1 text-base">
+                            <li><strong>Contoh Data:</strong> '80', '75', '90' (nilai ulangan), atau 'Bakso', 'Soto', 'Bakso' (jajanan favorit di kantin).</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. Apa itu Analisis Data? -->
+            <section class="bg-white p-6 md:p-8 rounded-lg shadow-lg">
+                <h2 class="text-2xl md:text-3xl font-bold text-blue-700 mb-4">B. Apa itu Analisis Data?</h2>
+                <div class="flex flex-col md:flex-row md:space-x-8 items-center">
+                    <div class="w-full md:w-1/3 mb-4 md:mb-0 flex-shrink-0">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz1aq93rHpxI1S627rdq0VUR9Sryuzk84mYg&s" 
+                             alt="Gambar placeholder proses data menjadi informasi" 
+                             class="rounded-lg shadow-md w-full h-auto object-cover">
+                    </div>
+                    <div class="w-full md:w-2/3">
+                        <p class="text-gray-700 leading-relaxed text-base md:text-lg">
+                            <strong>Analisis Data</strong> adalah proses mengolah data mentah untuk menemukan <strong>informasi</strong> yang berguna. Tujuannya untuk mengambil keputusan.
+                        </p>
+                        <ul class="list-disc list-inside mt-3 text-gray-600 space-y-1 text-base">
+                            <li><strong>Dari data nilai '80, 75, 90'</strong>, kita dapat info: "Nilai tertinggi adalah 90".</li>
+                            <li><strong>Dari data 'Bakso, Soto, Bakso'</strong>, kita dapat info: "Bakso adalah jajanan paling laku".</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. Alat Bantu -->
+            <section class="bg-white p-6 md:p-8 rounded-lg shadow-lg">
+                <h2 class="text-2xl md:text-3xl font-bold text-blue-700 mb-4">C. Alat Bantu: Aplikasi Pengolah Angka</h2>
+                <div class="flex flex-col md:flex-row md:space-x-8 items-center">
+                    <div class="w-full md:w-1/3 mb-4 md:mb-0 flex-shrink-0">
+                        <img src="https://www.zohowebstatic.com/sites/zweb/images/sheet/mobile-view.png" 
+                             alt="Gambar placeholder tampilan spreadsheet" 
+                             class="rounded-lg shadow-md w-full h-auto object-cover">
+                    </div>
+                    <div class="w-full md:w-2/3">
+                        <p class="text-gray-700 leading-relaxed text-base md:text-lg">
+                            Untuk menganalisis data, kita memakai software (aplikasi) khusus yang disebut <strong>Aplikasi Pengolah Angka</strong> atau <strong>Spreadsheet</strong>.
+                        </p>
+                        <p class="text-gray-700 leading-relaxed text-base md:text-lg mt-2">
+                            Aplikasi ini terdiri dari <strong>Kotak (Sel)</strong>, <strong>Baris (Rows)</strong>, dan <strong>Kolom (Columns)</strong> untuk menyusun data dengan rapi.
+                        </p>
+                        <ul class="list-disc list-inside mt-3 text-gray-600 space-y-1 text-base">
+                            <li><strong>Contoh Populer:</strong> <strong>Microsoft Excel</strong> dan <strong>Google Sheets</strong>.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 4. Fitur Dasar -->
+            <section class="bg-white p-6 md:p-8 rounded-lg shadow-lg">
+                <h2 class="text-2xl md:text-3xl font-bold text-blue-700 mb-4">D. Kemampuan Dasar Pengolah Angka</h2>
+                <div class="flex flex-col md:flex-row md:space-x-8 items-center">
+                    <div class="w-full md:w-1/3 mb-4 md:mb-0 flex-shrink-0">
+                        <img src="https://erry-ricardo.com/wp-content/uploads/2021/07/Gambar-2-26-Juli-2021.jpg" 
+                             alt="Gambar placeholder grafik data" 
+                             class="rounded-lg shadow-md w-full h-auto object-cover">
+                    </div>
+                    <div class="w-full md:w-2/3">
+                        <p class="text-gray-700 leading-relaxed text-base md:text-lg">
+                            Di aplikasi ini, kita bisa melakukan banyak hal canggih dengan cepat:
+                        </p>
+                        <ul class="list-disc list-inside mt-3 text-gray-600 space-y-1 text-base">
+                            <li><strong>Menyortir (Sort):</strong> Mengurutkan data (misal: nilai dari tertinggi ke terendah).</li>
+                            <li><strong>Rumus (Formula):</strong> Menggunakan rumus otomatis. Contoh: <code>=SUM()</code> (untuk menjumlahkan) dan <code>=AVERAGE()</code> (untuk mencari nilai rata-rata).</li>
+                            <li><strong>Membuat Grafik (Chart):</strong> Mengubah angka jadi gambar (grafik batang atau lingkaran) agar lebih mudah dibaca.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- Tombol Kembali -->
+        <div class="text-center mt-12">
+            <a href="index.html" class="bg-blue-600 text-white font-medium py-3 px-6 rounded-lg hover:bg-blue-700 transition-colors">
+                ← Kembali ke Daftar Materi
+            </a>
+        </div>
+
+    </main>
+
+    <!-- ==== Footer (Bagian Bawah) ==== -->
+    <footer class="bg-gray-800 text-white text-center p-6 mt-12">
+        <p>&copy; 2025 - Website Pembelajaran TIK Kelas 7</p>
+    </footer>
+
+
+    <!-- 3. Ini adalah kode JavaScript untuk menu mobile -->
+    <script>
+        // Mengambil elemen tombol dan menu mobile
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        // Menambahkan fungsi 'click' pada tombol
+        menuBtn.addEventListener('click', () => {
+            // Ini akan menambah/menghapus kelas 'hidden'
+            mobileMenu.classList.toggleg('hidden');
+        });
+    </script>
+
+</body>
+</html>

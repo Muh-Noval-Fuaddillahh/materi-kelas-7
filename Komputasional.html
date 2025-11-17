@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bab 3: Berpikir Komputasional</title>
+    <!-- 1. Memuat Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+
+    <!-- ==== Navbar (Bagian Atas) ==== -->
+    <nav class="bg-blue-600 text-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold">Informatika Kelas 7</a>
+            
+            <!-- Menu untuk Desktop -->
+            <div class="hidden md:flex space-x-6">
+                <a href="index.html" class="hover:text-blue-200">Home</a>
+                <a href="index.html#semester1" class="hover:text-blue-200">Semester 1</a>
+                <a href="index.html#semester2" class="hover:text-blue-200">Semester 2</a>
+            </div>
+
+            <!-- Tombol Menu Mobile (Hamburger) -->
+            <button id="menu-btn" class="md:hidden focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- Menu Mobile (Tersembunyi Awalnya) -->
+        <div id="mobile-menu" class="md:hidden hidden px-6 pb-4 space-y-2">
+            <a href="index.html" class="block hover:text-blue-200">Home</a>
+            <a href="index.html#semester1" class="block hover:text-blue-200">Semester 1</a>
+            <a href="index.html#semester2" class="block hover:text-blue-200">Semester 2</a>
+        </div>
+    </nav>
+
+    <!-- ==== Konten Utama ==== -->
+    <main class="container mx-auto px-6 py-12">
+        
+        <!-- Judul Halaman Materi -->
+        <header class="mb-10">
+            <h1 class="text-4xl font-bold text-gray-800 mb-3">Bab 3: Berpikir Komputasional 🧠</h1>
+            <p class="text-xl text-gray-600">
+                Sering disingkat <strong>CT (Computational Thinking)</strong>, ini adalah keahlian paling dasar di informatika.
+            </p>
+            <p class="text-lg text-gray-600 mt-2">
+                Tapi, ini BUKAN berarti "berpikir seperti komputer". Justru sebaliknya! Ini adalah <strong>cara manusia memecahkan masalah</strong> yang rumit secara terstruktur, agar solusinya bisa dipahami oleh manusia lain atau bahkan oleh komputer.
+            </p>
+        </header>
+
+        <!-- Garis Pemisah -->
+        <hr class="border-gray-300 mb-10">
+
+        <!-- Penjelasan 4 Pilar -->
+        <h2 class="text-3xl font-semibold text-center text-gray-800 mb-8">Empat Pilar Berpikir Komputasional</h2>
+        
+        <div class="space-y-10">
+
+            <!-- 1. Dekomposisi -->
+            <section class="bg-white p-6 md:p-8 rounded-lg shadow-lg">
+                <h2 class="text-2xl md:text-3xl font-bold text-blue-700 mb-4">1. Dekomposisi (Decomposition)</h2>
+                <!-- Flex container for image and text -->
+                <div class="flex flex-col md:flex-row md:space-x-8 items-center">
+                    <!-- Image Block -->
+                    <div class="w-full md:w-1/3 mb-4 md:mb-0 flex-shrink-0">
+                        <img src="https://jogja-training.com/wp-content/uploads/2018/01/PELATIHAN-PEMBUATAN-PROBLEM-SOLVING-AND-DECISION-1.jpg" 
+                             alt="Gambar placeholder memecah masalah besar jadi kecil" 
+                             class="rounded-lg shadow-md w-full h-auto object-cover">
+                    </div>
+                    <!-- Text Block -->
+                    <div class="w-full md:w-2/3">
+                        <p class="text-gray-700 leading-relaxed text-base md:text-lg">
+                            Dekomposisi adalah kemampuan untuk <strong>memecah masalah</strong> yang besar dan rumit menjadi bagian-bagian yang lebih kecil dan lebih mudah dikelola.
+                        </p>
+                        <p class="text-gray-700 leading-relaxed text-base md:text-lg mt-2">
+                            Masalah yang besar seringkali terlihat menakutkan. Dengan memecahnya, kita bisa fokus menyelesaikan satu masalah kecil pada satu waktu.
+                        </p>
+                        <p class="text-gray-600 mt-3 text-base">
+                            <strong>Contoh:</strong> Masalah "Membuat sepeda".
+                            <br>
+                            <strong>Dekomposisi:</strong> (1) membuat rangka, (2) membuat roda, (3) memasang stang, (4) memasang pedal dan rantai.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. Pengenalan Pola -->
+            <section class="bg-white p-6 md:p-8 rounded-lg shadow-lg">
+                <h2 class="text-2xl md:text-3xl font-bold text-blue-700 mb-4">2. Pengenalan Pola (Pattern Recognition)</h2>
+                <!-- Flex container for image and text -->
+                <div class="flex flex-col md:flex-row md:space-x-8 items-center">
+                    <!-- Image Block -->
+                    <div class="w-full md:w-1/3 mb-4 md:mb-0 flex-shrink-0">
+                        <img src="https://asset.kompas.com/data/photo/2022/01/25/61efb91eee51e.png" 
+                             alt="Gambar placeholder mencari kesamaan atau pola" 
+                             class="rounded-lg shadow-md w-full h-auto object-cover">
+                    </div>
+                    <!-- Text Block -->
+                    <div class="w-full md:w-2/3">
+                        <p class="text-gray-700 leading-relaxed text-base md:text-lg">
+                            Setelah masalah dipecah, kita <strong>mencari kesamaan</strong> atau <strong>pola</strong> di antara masalah-masalah kecil tersebut.
+                        </p>
+                        <p class="text-gray-700 leading-relaxed text-base md:text-lg mt-2">
+                            Jika kita menemukan pola yang sama, kita bisa menggunakan solusi yang sama. Ini membuat pekerjaan kita jauh lebih efisien.
+                        </p>
+                        <p class="text-gray-600 mt-3 text-base">
+                            <strong>Contoh:</strong> Saat membuat sepeda, kita sadar ada pola.
+                            <br>
+                            <strong>Pola:</strong> "Memasang roda butuh baut", "Memasang stang butuh baut", "Memasang pedal butuh baut". Solusinya sama: siapkan baut dan obeng.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. Abstraksi -->
+            <section class="bg-white p-6 md:p-8 rounded-lg shadow-lg">
+                <h2 class="text-2xl md:text-3xl font-bold text-blue-700 mb-4">3. Abstraksi (Abstraction)</h2>
+                <!-- Flex container for image and text -->
+                <div class="flex flex-col md:flex-row md:space-x-8 items-center">
+                    <!-- Image Block -->
+                    <div class="w-full md:w-1/3 mb-4 md:mb-0 flex-shrink-0">
+                        <img src="https://cnc-magazine.oramiland.com/parenting/images/top-image-7-cara-untuk-anda-kemba.width-800.format-webp.webp" 
+                             alt="Gambar placeholder fokus pada hal penting" 
+                             class="rounded-lg shadow-md w-full h-auto object-cover">
+                    </div>
+                    <!-- Text Block -->
+                    <div class="w-full md:w-2/3">
+                        <p class="text-gray-700 leading-relaxed text-base md:text-lg">
+                            Abstraksi adalah kemampuan untuk <strong>fokus pada informasi yang penting</strong> dan <strong>mengabaikan detail yang tidak relevan</strong> (tidak diperlukan).
+                        </p>
+                        <p class="text-gray-700 leading-relaxed text-base md:text-lg mt-2">
+                            Ini membantu kita menyederhanakan masalah dan tidak pusing dengan hal-hal kecil yang tidak memengaruhi solusi utama.
+                        </p>
+                        <p class="text-gray-600 mt-3 text-base">
+                            <strong>Contoh:</strong> Saat kamu naik ojek online.
+                            <br>
+                            <strong>Abstraksi (Penting):</strong> Pilih lokasi jemput, pilih tujuan, bayar.
+                            <br>
+                            <strong>Detail (Tidak Penting):</strong> Kamu tidak perlu tahu cara kerja GPS-nya atau bagaimana mesin motornya bekerja.
+                        </p>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- 4. Algoritma -->
+            <section class="bg-white p-6 md:p-8 rounded-lg shadow-lg">
+                <h2 class="text-2xl md:text-3xl font-bold text-blue-700 mb-4">4. Algoritma (Algorithms)</h2>
+                <!-- Flex container for image and text -->
+                <div class="flex flex-col md:flex-row md:space-x-8 items-center">
+                    <!-- Image Block -->
+                    <div class="w-full md:w-1/3 mb-4 md:mb-0 flex-shrink-0">
+                        <img src="https://itbox.id/wp-content/uploads/2023/02/contoh-algoritma-visual-paradigm-com.png" 
+                             alt="Gambar placeholder langkah-langkah solusi" 
+                             class="rounded-lg shadow-md w-full h-auto object-cover">
+                    </div>
+                    <!-- Text Block -->
+                    <div class="w-full md:w-2/3">
+                        <p class="text-gray-700 leading-relaxed text-base md:text-lg">
+                            Setelah masalahnya sederhana, kita merancang solusinya. Algoritma adalah <strong>solusi langkah-demi-langkah (step-by-step)</strong> yang jelas dan runtut.
+                        </p>
+                        <p class="text-gray-700 leading-relaxed text-base md:text-lg mt-2">
+                            Ini adalah "resep" atau "rencana aksi" kita. Algoritma yang baik harus logis dan tidak ambigu (tidak bermakna ganda).
+                        </p>
+                        <p class="text-gray-600 mt-3 text-base">
+                            <strong>Contoh:</strong> Algoritma membuat teh manis.
+                            <br>
+                            1. Siapkan gelas. 2. Masukkan teh celup. 3. Tuang air panas. 4. Tambah 2 sendok gula. 5. Aduk 10 kali. 6. Sajikan.
+                        </p>
+                    </div>
+                </div>
+            </section>
+        
+        </div>
+
+        <!-- Garis Pemisah -->
+        <hr class="border-gray-300 my-12">
+
+        <!-- Contoh Penerapan -->
+        <section class="bg-white p-6 md:p-8 rounded-lg shadow-lg">
+            <h2 class="text-3xl font-semibold text-center text-gray-800 mb-6">Contoh Penerapan 4 Pilar (Menyiapkan Tas Sekolah)</h2>
+            <div class="space-y-4 text-gray-700">
+                <p><strong>Masalah Besar:</strong> "Aku harus siap-siap sekolah besok pagi."</p>
+                <p><strong>1. Dekomposisi (Memecah):</strong></p>
+                <ul class="list-disc list-inside ml-6">
+                    <li>Menyiapkan buku pelajaran.</li>
+                    <li>Menyiapkan alat tulis.</li>
+                    <li>Menyiapkan seragam.</li>
+                </ul>
+                <p><strong>2. Pengenalan Pola (Mencari Pola):</strong></p>
+                <ul class="list-disc list-inside ml-6">
+                    <li>Aku lihat jadwal hari Selasa (Matematika, IPA, B. Indo).</li>
+                    <li>Polanya: "Setiap mata pelajaran butuh buku paket dan buku catatan."</li>
+                </ul>
+                <p><strong>3. Abstraksi (Fokus Penting):</strong></p>
+                <ul class="list-disc list-inside ml-6">
+                    <li>Yang penting: Buku apa yang harus dibawa (sesuai jadwal).</li>
+                    <li>Yang tidak penting: Warna sampul buku, merk pulpenku.</li>
+                </ul>
+                <p><strong>4. Algoritma (Langkah-langkah):</strong></p>
+                <ol class="list-decimal list-inside ml-6">
+                    <li>Buka jadwal pelajaran hari Selasa.</li>
+                    <li>Untuk setiap pelajaran, ambil buku paket & buku catatan, masukkan ke tas.</li>
+                    <li>Ambil tempat pensil, masukkan ke tas.</li>
+                    <li>Keluarkan seragam putih-biru dari lemari.</li>
+                    <li>Selesai.</li>
+                </ol>
+            </div>
+        </section>
+
+
+        <!-- Tombol Kembali -->
+        <div class="text-center mt-12">
+            <a href="index.html" class="bg-blue-600 text-white font-medium py-3 px-6 rounded-lg hover:bg-blue-700 transition-colors">
+                ← Kembali ke Daftar Materi
+            </a>
+        </div>
+
+    </main>
+
+    <!-- ==== Footer (Bagian Bawah) ==== -->
+    <footer class="bg-gray-800 text-white text-center p-6 mt-12">
+        <p>&copy; 2025 - Website Pembelajaran TIK Kelas 7</p>
+    </footer>
+
+
+    <!-- 3. Ini adalah kode JavaScript untuk menu mobile -->
+    <script>
+        // Mengambil elemen tombol dan menu mobile
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        // Menambahkan fungsi 'click' pada tombol
+        menuBtn.addEventListener('click', () => {
+            // Ini akan menambah/menghapus kelas 'hidden'
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bab 4: Sistem Komputer</title>
+    <!-- 1. Memuat Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+
+    <!-- ==== Navbar (Bagian Atas) ==== -->
+    <nav class="bg-blue-600 text-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold">Informatika Kelas 7</a>
+            
+            <!-- Menu untuk Desktop -->
+            <div class="hidden md:flex space-x-6">
+                <a href="index.html" class="hover:text-blue-200">Home</a>
+                <a href="index.html#semester1" class="hover:text-blue-200">Semester 1</a>
+                <a href="index.html#semester2" class="hover:text-blue-200">Semester 2</a>
+            </div>
+
+            <!-- Tombol Menu Mobile (Hamburger) -->
+            <button id="menu-btn" class="md:hidden focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- Menu Mobile (Tersembunyi Awalnya) -->
+        <div id="mobile-menu" class="md:hidden hidden px-6 pb-4 space-y-2">
+            <a href="index.html" class="block hover:text-blue-200">Home</a>
+            <a href="index.html#semester1" class="block hover:text-blue-200">Semester 1</a>
+            <a href="index.html#semester2" class="block hover:text-blue-200">Semester 2</a>
+        </div>
+    </nav>
+
+    <!-- ==== Konten Utama ==== -->
+    <main class="container mx-auto px-6 py-12">
+        
+        <!-- Judul Halaman Materi -->
+        <header class="mb-10">
+            <h1 class="text-4xl font-bold text-gray-800 mb-3">Bab 4: Sistem Komputer 🖥️</h1>
+            <p class="text-xl text-gray-600">
+                Pernahkah kamu berpikir, apa yang membuat komputer bisa menyala dan menjalankan game? Jawabannya adalah "Sistem Komputer".
+            </p>
+            <p class="text-lg text-gray-600 mt-2">
+                Sebuah "sistem" artinya ada bagian-bagian berbeda yang bekerja bersama untuk satu tujuan. Komputer tidak bisa bekerja jika salah satu bagiannya hilang. Ada 3 bagian utama!
+            </p>
+        </header>
+
+        <!-- Garis Pemisah -->
+        <hr class="border-gray-300 mb-10">
+
+        <!-- 3 Komponen Utama -->
+        <h2 class="text-3xl font-semibold text-center text-gray-800 mb-8">Tiga Komponen Wajib Sistem Komputer</h2>
+        <div class="grid md:grid-cols-3 gap-6 text-center mb-12">
+            <div class="bg-white p-6 rounded-lg shadow-lg">
+                <h3 class="text-2xl font-bold text-blue-700">1. Hardware</h3>
+                <p class="text-gray-600">(Perangkat Keras)</p>
+                <div class="text-5xl my-4">🔧</div>
+                <p class="text-gray-700">Semua bagian yang bisa kamu sentuh fisiknya.</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-lg">
+                <h3 class="text-2xl font-bold text-blue-700">2. Software</h3>
+                <p class="text-gray-600">(Perangkat Lunak)</p>
+                <div class="text-5xl my-4">💿</div>
+                <p class="text-gray-700">Program atau aplikasi yang tidak bisa disentuh.</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-lg">
+                <h3 class="text-2xl font-bold text-blue-700">3. Brainware</h3>
+                <p class="text-gray-600">(Pengguna)</p>
+                <div class="text-5xl my-4">👩‍💻</div>
+                <p class="text-gray-700">Manusia yang memakai atau mengoperasikan komputer.</p>
+            </div>
+        </div>
+
+        <!-- Garis Pemisah -->
+        <hr class="border-gray-300 my-12">
+
+        <!-- ======================= -->
+        <!--     BAGIAN 1: HARDWARE  -->
+        <!-- ======================= -->
+        <h2 class="text-3xl font-semibold text-gray-800 mb-6">Bagian 1: HARDWARE (Perangkat Keras) 🔧</h2>
+        <p class="text-lg text-gray-600 mb-8">Hardware adalah tubuh dari komputer. Ini adalah semua alat fisik yang bisa kamu lihat dan sentuh. Hardware dibagi lagi menjadi 4 bagian berdasarkan fungsinya:</p>
+        
+        <div class="space-y-10">
+
+            <!-- 1. Input -->
+            <section class="bg-white p-6 md:p-8 rounded-lg shadow-lg">
+                <h2 class="text-2xl md:text-3xl font-bold text-blue-700 mb-4">A. Alat Input (Masukan)</h2>
+                <div class="flex flex-col md:flex-row md:space-x-8 items-center">
+                    <div class="w-full md:w-1/3 mb-4 md:mb-0 flex-shrink-0">
+                        <img src="https://m.media-amazon.com/images/I/71m9lxVcSlL._AC_UF894,1000_QL80_.jpg" 
+                             alt="Gambar placeholder keyboard dan mouse" 
+                             class="rounded-lg shadow-md w-full h-auto object-cover">
+                    </div>
+                    <div class="w-full md:w-2/3">
+                        <p class="text-gray-700 leading-relaxed text-base md:text-lg">
+                            Ini adalah alat untuk <strong>memasukkan perintah</strong> atau data ke komputer. Ini adalah "mulut" dan "telinga" komputer.
+                        </p>
+                        <ul class="list-disc list-inside mt-3 text-gray-600 space-y-1 text-base">
+                            <li><strong>Keyboard:</strong> Untuk mengetik huruf dan angka.</li>
+                            <li><strong>Mouse:</strong> Untuk menggerakkan kursor (panah) di layar.</li>
+                            <li><strong>Mikrofon:</strong> Untuk memasukkan data suara.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. Process -->
+            <section class="bg-white p-6 md:p-8 rounded-lg shadow-lg">
+                <h2 class="text-2xl md:text-3xl font-bold text-blue-700 mb-4">B. Alat Proses (Pemroses)</h2>
+                <div class="flex flex-col md:flex-row md:space-x-8 items-center">
+                    <div class="w-full md:w-1/3 mb-4 md:mb-0 flex-shrink-0">
+                        <img src="https://media.licdn.com/dms/image/v2/D4D12AQEfwxyppQjp9A/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1662417949876?e=2147483647&v=beta&t=fANlSi_RqTRuffYVQuNgIlzhXblQYfVbAEFW4TlKZHc" 
+                             alt="Gambar placeholder CPU dan RAM" 
+                             class="rounded-lg shadow-md w-full h-auto object-cover">
+                    </div>
+                    <div class="w-full md:w-2/3">
+                        <p class="text-gray-700 leading-relaxed text-base md:text-lg">
+                            Ini adalah <strong>otak komputer</strong>. Tugasnya adalah memproses semua perintah yang kamu berikan (dari alat input) dan menjalankannya.
+                        </p>
+                        <ul class="list-disc list-inside mt-3 text-gray-600 space-y-1 text-base">
+                            <li><strong>CPU (Central Processing Unit) / Processor:</strong> Otak utama yang menghitung semua.</li>
+                            <li><strong>RAM (Random Access Memory):</strong> Memori sementara untuk menyimpan data yang sedang dipakai saat itu.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. Output -->
+            <section class="bg-white p-6 md:p-8 rounded-lg shadow-lg">
+                <h2 class="text-2xl md:text-3xl font-bold text-blue-700 mb-4">C. Alat Output (Keluaran)</h2>
+                <div class="flex flex-col md:flex-row md:space-x-8 items-center">
+                    <div class="w-full md:w-1/3 mb-4 md:mb-0 flex-shrink-0">
+                        <img src="https://static.vecteezy.com/system/resources/previews/002/525/918/non_2x/printer-hardware-machine-and-monitor-computer-devices-vector.jpg" 
+                             alt="Gambar placeholder Monitor dan Printer" 
+                             class="rounded-lg shadow-md w-full h-auto object-cover">
+                    </div>
+                    <div class="w-full md:w-2/3">
+                        <p class="text-gray-700 leading-relaxed text-base md:text-lg">
+                            Setelah data diproses, komputer perlu menunjukkannya padamu. Alat output adalah cara komputer <strong>memberikan hasil</strong>.
+                        </p>
+                        <ul class="list-disc list-inside mt-3 text-gray-600 space-y-1 text-base">
+                            <li><strong>Monitor:</strong> Menampilkan gambar dan teks di layar.</li>
+                            <li><strong>Speaker:</strong> Mengeluarkan hasil berupa suara.</li>
+                            <li><strong>Printer:</strong> Mencetak hasil ke kertas.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 4. Storage -->
+            <section class="bg-white p-6 md:p-8 rounded-lg shadow-lg">
+                <h2 class="text-2xl md:text-3xl font-bold text-blue-700 mb-4">D. Alat Storage (Penyimpanan)</h2>
+                <div class="flex flex-col md:flex-row md:space-x-8 items-center">
+                    <div class="w-full md:w-1/3 mb-4 md:mb-0 flex-shrink-0">
+                        <img src="https://images-cdn.ubuy.co.id/634ee5e3b4b8f71b1b214e97-ronshin-consumerelectronics-sata3-0-ssd.jpg" 
+                             alt="Gambar placeholder Hard Disk" 
+                             class="rounded-lg shadow-md w-full h-auto object-cover">
+                    </div>
+                    <div class="w-full md:w-2/3">
+                        <p class="text-gray-700 leading-relaxed text-base md:text-lg">
+                            Ini adalah "kotak memori" komputer. Bedanya dengan RAM, alat storage menyimpan data secara <strong>permanen</strong> (tidak hilang meski komputer mati).
+                        </p>
+                        <ul class="list-disc list-inside mt-3 text-gray-600 space-y-1 text-base">
+                            <li><strong>Hard Disk (HDD) / SSD:</strong> Menyimpan semua data sistem, aplikasi, dan file-file kamu.</li>
+                            <li><strong>Flash Drive (Flashdisk):</strong> Alat simpan data eksternal yang bisa dibawa-bawa.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Garis Pemisah -->
+        <hr class="border-gray-300 my-12">
+
+        <!-- ======================= -->
+        <!--    BAGIAN 2: SOFTWARE   -->
+        <!-- ======================= -->
+        <h2 class="text-3xl font-semibold text-gray-800 mb-6">Bagian 2: SOFTWARE (Perangkat Lunak) 💿</h2>
+        <section class="bg-white p-6 md:p-8 rounded-lg shadow-lg">
+            <div class="flex flex-col md:flex-row md:space-x-8 items-center">
+                <div class="w-full md:w-1/3 mb-4 md:mb-0 flex-shrink-0">
+                    <img src="https://cdnwpedutorenews.gramedia.net/wp-content/uploads/2022/09/02011735/cover.webp" 
+                         alt="Gambar placeholder logo aplikasi" 
+                         class="rounded-lg shadow-md w-full h-auto object-cover">
+                </div>
+                <div class="w-full md:w-2/3">
+                    <p class="text-gray-700 leading-relaxed text-base md:text-lg">
+                        Software adalah "jiwa" dari komputer. Ini adalah data atau instruksi (program) yang tidak bisa kamu sentuh. Software memberi tahu hardware apa yang harus dilakukan.
+                    </p>
+                    <ul class="list-disc list-inside mt-3 text-gray-600 space-y-1 text-base">
+                        <li><strong>Sistem Operasi (OS):</strong> "Manajer" utama komputer. Tanpa OS, komputer tidak bisa menyala.
+                            <br><em>Contoh: Windows, Android, iOS, Linux.</em>
+                        </li>
+                        <li><strong>Aplikasi (Apps):</strong> Program untuk tugas tertentu.
+                            <br><em>Contoh: Microsoft Word (mengetik), Google Chrome (internet), WhatsApp (chat), Game.</em>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Garis Pemisah -->
+        <hr class="border-gray-300 my-12">
+
+        <!-- ======================= -->
+        <!--    BAGIAN 3: BRAINWARE  -->
+        <!-- ======================= -->
+        <h2 class="text-3xl font-semibold text-gray-800 mb-6">Bagian 3: BRAINWARE (Pengguna) 👩‍💻</h2>
+        <section class="bg-white p-6 md:p-8 rounded-lg shadow-lg">
+            <div class="flex flex-col md:flex-row md:space-x-8 items-center">
+                <div class="w-full md:w-1/3 mb-4 md:mb-0 flex-shrink-0">
+                    <img src="https://randyrahmanhussen.biz.id/wp-content/uploads/2024/02/image-18-1024x576.png" 
+                         alt="Gambar placeholder orang pakai komputer" 
+                         class="rounded-lg shadow-md w-full h-auto object-cover">
+                </div>
+                <div class="w-full md:w-2/3">
+                    <p class="text-gray-700 leading-relaxed text-base md:text-lg">
+                        Ini adalah komponen terpenting! Brainware adalah <strong>manusia</strong> yang menggunakan, mengoperasikan, atau membuat program komputer.
+                    </p>
+                    <p class="text-gray-700 leading-relaxed text-base md:text-lg mt-2">
+                        Secanggih apa pun Hardware dan Software, mereka tidak berguna jika tidak ada manusia yang memberi perintah.
+                    </p>
+                    <ul class="list-disc list-inside mt-3 text-gray-600 space-y-1 text-base">
+                        <li><strong>Programmer:</strong> Orang yang membuat software/aplikasi.</li>
+                        <li><strong>Operator:</strong> Orang yang menjalankan komputer (misal: kasir, admin).</li>
+                        <li><strong>User (Pengguna):</strong> Kita semua yang memakai komputer untuk sehari-hari.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Tombol Kembali -->
+        <div class="text-center mt-12">
+            <a href="index.html" class="bg-blue-600 text-white font-medium py-3 px-6 rounded-lg hover:bg-blue-700 transition-colors">
+                ← Kembali ke Daftar Materi
+            </a>
+        </div>
+
+    </main>
+
+    <!-- ==== Footer (Bagian Bawah) ==== -->
+    <footer class="bg-gray-800 text-white text-center p-6 mt-12">
+        <p>&copy; 2025 - Website Pembelajaran TIK Kelas 7</p>
+    </footer>
+
+
+    <!-- 3. Ini adalah kode JavaScript untuk menu mobile -->
+    <script>
+        // Mengambil elemen tombol dan menu mobile
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        // Menambahkan fungsi 'click' pada tombol
+        menuBtn.addEventListener('click', () => {
+            // Ini akan menambah/menghapus kelas 'hidden'
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html>

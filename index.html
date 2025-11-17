@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pembelajaran TIK Kelas 7</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+
+    <nav class="bg-blue-600 text-white shadow-md">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold">Informatika Kelas 7</a>
+            
+            <div class="hidden md:flex space-x-6">
+                <a href="#" class="hover:text-blue-200">Home</a>
+                <a href="#semester1" class="hover:text-blue-200">Semester 1</a>
+                <a href="#semester2" class="hover:text-blue-200">Semester 2</a>
+            </div>
+
+            <button id="menu-btn" class="md:hidden focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="md:hidden hidden px-6 pb-4 space-y-2">
+            <a href="#" class="block hover:text-blue-200">Home</a>
+            <a href="#semester1" class="block hover:text-blue-200">Semester 1</a>
+            <a href="#semester2" class="block hover:text-blue-200">Semester 2</a>
+        </div>
+    </nav>
+
+    <main class="container mx-auto px-6 py-12">
+        
+        <header class="text-center mb-12">
+            <h1 class="text-4xl font-bold text-gray-800 mb-2">Selamat Datang di Website Pembelajaran</h1>
+            <p class="text-xl text-gray-600">Materi TIK / Informatika untuk SMP Kelas 7</p>
+        </header>
+
+        <section id="semester1" class="mb-12">
+            <h2 class="text-3xl font-semibold text-blue-700 border-b-2 border-blue-300 pb-2 mb-6">
+                📚 Semester 1: Pengenalan Dasar
+            </h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Bab 1: Perkenalan & Sejarah Teknologi</h3>
+                    <p class="text-gray-600 mb-4">Mengenal Sejaran Tentang teknologi dari masa-kemasa.</p>
+                    <a href="pengenalanteknologi.html" class="text-blue-600 hover:underline font-medium">Mulai Belajar →</a>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Bab 2: Informatika & Kebutuhan Sehari-hari</h3>
+                    <p class="text-gray-600 mb-4">Mengenal kebutuhan informatika sehari-hari.</p>
+                    <a href="informatikaseharihari.html" class="text-blue-600 hover:underline font-medium">Mulai Belajar →</a>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Bab 3: Berpikir Komputasional</h3>
+                    <p class="text-gray-600 mb-4">Mengenal konsep dekomposisi, pola, abstraksi, dan algoritma.</p>
+                    <a href="Komputasional.html" class="text-blue-600 hover:underline font-medium">Mulai Belajar →</a>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Bab 4: Sistem Komputer</h3>
+                    <p class="text-gray-600 mb-4">Belajar tentang Hardware, Software, dan interaksinya.</p>
+                    <a href="sistem-komputer.html" class="text-blue-600 hover:underline font-medium">Mulai Belajar →</a>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Bab 5: Teknologi Informasi (TIK)</h3>
+                    <p class="text-gray-600 mb-4">Pengenalan aplikasi dasar seperti pengolah kata (Word/Docs).</p>
+                    <a href="tik.html" class="text-blue-600 hover:underline font-medium">Mulai Belajar →</a>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Bab 6: Jaringan & Internet</h3>
+                    <p class="text-gray-600 mb-4">Konsep dasar jaringan, cara kerja internet, dan mencari informasi.</p>
+                    <a href="jaringan.html" class="text-blue-600 hover:underline font-medium">Mulai Belajar →</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="semester2" class="mb-12">
+            <h2 class="text-3xl font-semibold text-blue-700 border-b-2 border-blue-300 pb-2 mb-6">
+                💡 Semester 2: Penerapan dan Kreasi
+            </h2>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Bab 7: Analisis Data</h3>
+                    <p class="text-gray-600 mb-4">Menggunakan pengolah angka (Excel/Sheets) dan membuat grafik.</p>
+                    <a href="analisis.html" class="text-blue-600 hover:underline font-medium">Mulai Belajar →</a>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Bab 8: Algoritma & Pemrograman</h3>
+                    <p class="text-gray-600 mb-4">Pengenalan logika pemrograman visual (Scratch).</p>
+                    <a href="algoritma.html" class="text-blue-600 hover:underline font-medium">Mulai Belajar →</a>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Bab 9: Dampak Sosial Informatika</h3>
+                    <p class="text-gray-600 mb-4">Etika digital, jejak digital, privasi, dan keamanan siber.</p>
+                    <a href="dampaksosial.html" class="text-blue-600 hover:underline font-medium">Mulai Belajar →</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-800 text-white text-center p-6 mt-12">
+        <p>&copy; 2025 - Website Pembelajaran TIK Kelas 7</p>
+    </footer>
+
+
+    <script>
+        // Mengambil elemen tombol dan menu mobile
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        // Menambahkan fungsi 'click' pada tombol
+        menuBtn.addEventListener('click', () => {
+            // Ini akan menambah/menghapus kelas 'hidden' pada menu mobile
+            // 'hidden' adalah kelas Tailwind yang berarti "sembunyikan elemen ini"
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html>

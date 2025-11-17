@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bab 2: Informatika & Kebutuhan Sehari-hari</title>
+    <!-- 1. Memuat Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+
+    <!-- ==== Navbar (Bagian Atas) ==== -->
+    <!-- Ini adalah navbar yang SAMA PERSIS dengan di index.html -->
+    <!-- Link-nya sudah saya sesuaikan agar kembali ke halaman utama -->
+    <nav class="bg-blue-600 text-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold">Informatika Kelas 7</a>
+            
+            <!-- Menu untuk Desktop -->
+            <div class="hidden md:flex space-x-6">
+                <a href="index.html" class="hover:text-blue-200">Home</a>
+                <a href="index.html#semester1" class="hover:text-blue-200">Semester 1</a>
+                <a href="index.html#semester2" class="hover:text-blue-200">Semester 2</a>
+            </div>
+
+            <!-- Tombol Menu Mobile (Hamburger) -->
+            <button id="menu-btn" class="md:hidden focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- Menu Mobile (Tersembunyi Awalnya) -->
+        <div id="mobile-menu" class="md:hidden hidden px-6 pb-4 space-y-2">
+            <a href="index.html" class="block hover:text-blue-200">Home</a>
+            <a href="index.html#semester1" class="block hover:text-blue-200">Semester 1</a>
+            <a href="index.html#semester2" class="block hover:text-blue-200">Semester 2</a>
+        </div>
+    </nav>
+
+    <!-- ==== Konten Utama ==== -->
+    <main class="container mx-auto px-6 py-12">
+        
+        <!-- Judul Halaman Materi -->
+        <header class="mb-10">
+            <h1 class="text-4xl font-bold text-gray-800 mb-3">Bab 1: Informatika & Kebutuhan Sehari-hari</h1>
+            <p class="text-xl text-gray-600">
+                Kamu sadar nggak, kalau hidup kita sekarang *nggak bisa lepas* dari informatika?
+                Informatika bukan cuma soal komputer, tapi ilmu yang bikin semua teknologi canggih di sekitar kita berjalan.
+            </p>
+            <p class="text-lg text-gray-600 mt-2">
+                Yuk, kita lihat contohnya!
+            </p>
+        </header>
+
+        <!-- Garis Pemisah -->
+        <hr class="border-gray-300 mb-10">
+
+        <!-- Daftar Konten -->
+        <div class="space-y-8">
+
+            <!-- 1. Komunikasi -->
+            <section class="bg-white p-6 rounded-lg shadow-lg flex items-start space-x-6">
+                <div class="text-5xl flex-shrink-0">📱</div>
+                <div>
+                    <h2 class="text-2xl font-bold text-blue-700 mb-2">1. Komunikasi & Berteman</h2>
+                    <p class="text-gray-700 leading-relaxed">
+                        Dulu, kirim kabar ke luar kota butuh surat berhari-hari. Sekarang, kamu bisa kirim pesan <strong>WhatsApp (WA)</strong>, *video call* kakek-nenek, sampai *upload* foto di <strong>Instagram</strong> atau <strong>TikTok</strong> dalam hitungan detik.
+                    </p>
+                    <p class="text-gray-600 mt-2 text-sm">
+                        <strong>Konsep Informatika:</strong> Jaringan Internet, Enkripsi (pengaman pesan), dan Database (penyimpan data).
+                    </p>
+                </div>
+            </section>
+
+            <!-- 2. Informasi -->
+            <section class="bg-white p-6 rounded-lg shadow-lg flex items-start space-x-6">
+                <div class="text-5xl flex-shrink-0">🔍</div>
+                <div>
+                    <h2 class="text-2xl font-bold text-blue-700 mb-2">2. Mencari Informasi & Belajar</h2>
+                    <p class="text-gray-700 leading-relaxed">
+                        Bingung soal PR? Kamu tinggal cari di <strong>Google Search</strong>. Mau lihat tutorial masak? Buka <strong>YouTube</strong>. Seluruh perpustakaan dunia ada di HP-mu.
+                    </p>
+                    <p class="text-gray-600 mt-2 text-sm">
+                        <strong>Konsep Informatika:</strong> Algoritma Pencarian (otak Google), Big Data (data super besar), dan Web Crawler (robot pencari data).
+                    </p>
+                </div>
+            </section>
+
+            <!-- 3. Transaksi -->
+            <section class="bg-white p-6 rounded-lg shadow-lg flex items-start space-x-6">
+                <div class="text-5xl flex-shrink-0">🛒</div>
+                <div>
+                    <h2 class="text-2xl font-bold text-blue-700 mb-2">3. Belanja & Jajan (Ekonomi)</h2>
+                    <p class="text-gray-700 leading-relaxed">
+                        Beli baju baru di <strong>Shopee/Tokopedia</strong>, bayar jajan di kantin pakai <strong>QRIS (GoPay/DANA)</strong>, atau pesan makan lewat <strong>GoFood</strong>. Dompet fisik mulai tergantikan dompet digital.
+                    </p>
+                    <p class="text-gray-600 mt-2 text-sm">
+                        <strong>Konsep Informatika:</strong> E-Commerce, Fintech (Teknologi Finansial), dan Kriptografi (pengaman data uang).
+                    </p>
+                </div>
+            </section>
+            
+            <!-- 4. Transportasi -->
+            <section class="bg-white p-6 rounded-lg shadow-lg flex items-start space-x-6">
+                <div class="text-5xl flex-shrink-0">🗺️</div>
+                <div>
+                    <h2 class="text-2xl font-bold text-blue-700 mb-2">4. Pergi-Pergi (Transportasi)</h2>
+                    <p class="text-gray-700 leading-relaxed">
+                        Nggak perlu takut tersesat lagi. Ada <strong>Google Maps</strong> yang menunjukkan jalan tercepat dan menghindari macet. Kamu juga bisa pesan ojek online (<strong>Gojek/Grab</strong>) dari mana saja.
+                    </p>
+                    <p class="text-gray-600 mt-2 text-sm">
+                        <strong>Konsep Informatika:</strong> GPS (penentu lokasi), Algoritma Routing (pencari rute), dan Algoritma Matching (pencari driver).
+                    </p>
+                </div>
+            </section>
+
+            <!-- 5. Hiburan -->
+            <section class="bg-white p-6 rounded-lg shadow-lg flex items-start space-x-6">
+                <div class="text-5xl flex-shrink-0">🎬</div>
+                <div>
+                    <h2 class="text-2xl font-bold text-blue-700 mb-2">5. Nonton & Main Game (Hiburan)</h2>
+                    <p class="text-gray-700 leading-relaxed">
+                        Kamu bisa nonton film kapan saja di <strong>Netflix</strong> atau dengar lagu di <strong>Spotify</strong> tanpa harus *download* dulu. Kamu juga bisa main game online (<strong>Mobile Legends</strong>) bareng teman-temanmu.
+                    </p>
+                    <p class="text-gray-600 mt-2 text-sm">
+                        <strong>Konsep Informatika:</strong> Teknologi Streaming, Cloud Computing (penyimpanan di server), dan Algoritma Rekomendasi (penebak selera).
+                    </p>
+                </div>
+            </section>
+        
+        </div>
+
+        <!-- Tombol Kembali -->
+        <div class="text-center mt-12">
+            <a href="index.html" class="bg-blue-600 text-white font-medium py-3 px-6 rounded-lg hover:bg-blue-700 transition-colors">
+                ← Kembali ke Daftar Materi
+            </a>
+        </div>
+
+    </main>
+
+    <!-- ==== Footer (Bagian Bawah) ==== -->
+    <footer class="bg-gray-800 text-white text-center p-6 mt-12">
+        <p>&copy; 2025 - Website Pembelajaran TIK Kelas 7</p>
+    </footer>
+
+
+    <!-- 3. Ini adalah kode JavaScript untuk menu mobile -->
+    <script>
+        // Mengambil elemen tombol dan menu mobile
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        // Menambahkan fungsi 'click' pada tombol
+        menuBtn.addEventListener('click', () => {
+            // Ini akan menambah/menghapus kelas 'hidden'
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html>

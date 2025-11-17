@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bab 8: Algoritma & Pemrograman Visual</title>
+    <!-- 1. Memuat Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+
+    <!-- ==== Navbar (Bagian Atas) ==== -->
+    <nav class="bg-blue-600 text-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold">Informatika Kelas 7</a>
+            
+            <!-- Menu untuk Desktop -->
+            <div class="hidden md:flex space-x-6">
+                <a href="index.html" class="hover:text-blue-200">Home</a>
+                <a href="index.html#semester1" class="hover:text-blue-200">Semester 1</a>
+                <a href="index.html#semester2" class="hover:text-blue-200">Semester 2</a>
+            </div>
+
+            <!-- Tombol Menu Mobile (Hamburger) -->
+            <button id="menu-btn" class="md:hidden focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- Menu Mobile (Tersembunyi Awalnya) -->
+        <div id="mobile-menu" class="md:hidden hidden px-6 pb-4 space-y-2">
+            <a href="index.html" class="block hover:text-blue-200">Home</a>
+            <a href="index.html#semester1" class="block hover:text-blue-200">Semester 1</a>
+            <a href="index.html#semester2" class="block hover:text-blue-200">Semester 2</a>
+        </div>
+    </nav>
+
+    <!-- ==== Konten Utama ==== -->
+    <main class="container mx-auto px-6 py-12">
+        
+        <!-- Judul Halaman Materi -->
+        <header class="mb-10">
+            <h1 class="text-4xl font-bold text-gray-800 mb-3">Bab 8: Algoritma & Pemrograman 💡</h1>
+            <p class="text-xl text-gray-600">
+                Di Bab 3 (Berpikir Komputasional), kita sudah belajar pilar terakhir yaitu <strong>Algoritma</strong>.
+            </p>
+            <p class="text-lg text-gray-600 mt-2">
+                Sekarang, kita akan belajar bagaimana cara "memberikan" algoritma itu kepada komputer. Inilah yang disebut **Pemrograman**!
+            </p>
+        </header>
+
+        <!-- Garis Pemisah -->
+        <hr class="border-gray-300 mb-10">
+
+        <div class="space-y-10">
+
+            <!-- 1. Apa itu Algoritma? (Review) -->
+            <section class="bg-white p-6 md:p-8 rounded-lg shadow-lg">
+                <h2 class="text-2xl md:text-3xl font-bold text-blue-700 mb-4">A. Ingat Lagi: Apa itu Algoritma?</h2>
+                <div class="flex flex-col md:flex-row md:space-x-8 items-center">
+                    <div class="w-full md:w-1/3 mb-4 md:mb-0 flex-shrink-0">
+                        <img src="https://dmiskandar.wordpress.com/wp-content/uploads/2024/08/image-20.jpeg?w=1024" 
+                             alt="Gambar placeholder resep masakan sebagai algoritma" 
+                             class="rounded-lg shadow-md w-full h-auto object-cover">
+                    </div>
+                    <div class="w-full md:w-2/3">
+                        <p class="text-gray-700 leading-relaxed text-base md:text-lg">
+                            <strong>Algoritma</strong> adalah <strong>resep</strong> atau <strong>langkah-langkah</strong> yang runtut dan jelas untuk menyelesaikan suatu masalah.
+                        </p>
+                        <p class="text-gray-700 leading-relaxed text-base md:text-lg mt-2">
+                            Komputer itu "bodoh", dia tidak bisa berpikir sendiri. Dia hanya bisa mengikuti perintah kita. Algoritma adalah perintah yang kita siapkan untuknya.
+                        </p>
+                        <p class="text-gray-600 mt-3 text-base">
+                            <strong>Contoh:</strong> Algoritma "Membuat Teh Manis" (1. Siapkan gelas, 2. Masukkan teh, 3. Tuang air panas, dst.)
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. Apa itu Pemrograman? -->
+            <section class="bg-white p-6 md:p-8 rounded-lg shadow-lg">
+                <h2 class="text-2xl md:text-3xl font-bold text-blue-700 mb-4">B. Apa itu Pemrograman?</h2>
+                <div class="flex flex-col md:flex-row md:space-x-8 items-center">
+                    <div class="w-full md:w-1/3 mb-4 md:mb-0 flex-shrink-0">
+                        <img src="https://itbox.id/wp-content/uploads/2023/01/perbedaan-programmer-dan-developer.jpeg" 
+                             alt="Gambar placeholder orang sedang memprogram" 
+                             class="rounded-lg shadow-md w-full h-auto object-cover">
+                    </div>
+                    <div class="w-full md:w-2/3">
+                        <p class="text-gray-700 leading-relaxed text-base md:text-lg">
+                            <strong>Pemrograman</strong> adalah proses <strong>menulis algoritma</strong> ke dalam bahasa yang dimengerti oleh komputer.
+                        </p>
+                        <p class="text-gray-700 leading-relaxed text-base md:text-lg mt-2">
+                            Manusia berbicara Bahasa Indonesia. Komputer berbicara <strong>Bahasa Pemrograman</strong> (seperti Python, Java, atau C++).
+                        </p>
+                        <p class="text-gray-600 mt-3 text-base">
+                            Orang yang melakukan pemrograman disebut <strong>Programmer</strong>.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. Pemrograman Visual (Scratch) -->
+            <section class="bg-white p-6 md:p-8 rounded-lg shadow-lg">
+                <h2 class="text-2xl md:text-3xl font-bold text-blue-700 mb-4">C. Pemrograman Visual (Untuk Pemula)</h2>
+                <div class="flex flex-col md:flex-row md:space-x-8 items-center">
+                    <div class="w-full md:w-1/3 mb-4 md:mb-0 flex-shrink-0">
+                        <img src="https://palcomtech.ac.id/wp-content/uploads/2023/10/opengraph-home.png" 
+                             alt="Gambar placeholder blok kode visual" 
+                             class="rounded-lg shadow-md w-full h-auto object-cover">
+                    </div>
+                    <div class="w-full md:w-2/3">
+                        <p class="text-gray-700 leading-relaxed text-base md:text-lg">
+                            Menulis bahasa pemrograman (seperti Python) bisa sulit untuk pemula. Karena itu, ada yang namanya <strong>Pemrograman Visual</strong>.
+                        </p>
+                        <p class="text-gray-700 leading-relaxed text-base md:text-lg mt-2">
+                            Di sini, kita tidak mengetik kode, tapi <strong>menyusun balok-balok puzzle (blok)</strong> yang sudah berisi perintah. Ini jauh lebih mudah dan seru!
+                        </p>
+                        <ul class="list-disc list-inside mt-3 text-gray-600 space-y-1 text-base">
+                            <li><strong>Contoh Populer:</strong> <strong>Scratch</strong> (dibuat oleh MIT) dan <strong>Blockly</strong> (dibuat oleh Google).</li>
+                            <li><strong>Kegunaan:</strong> Membuat animasi, cerita interaktif, dan game sederhana.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 4. Konsep Dasar di Scratch -->
+            <section class="bg-white p-6 md:p-8 rounded-lg shadow-lg">
+                <h2 class="text-2xl md:text-3xl font-bold text-blue-700 mb-4">D. Konsep Dasar di Scratch</h2>
+                <div class="flex flex-col md:flex-row md:space-x-8 items-center">
+                    <div class="w-full md:w-1/3 mb-4 md:mb-0 flex-shrink-0">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG3JXhlTE-V9y5_ALqwzf476waisUQrPJCWQ&s" 
+                             alt="Gambar placeholder karakter Scratch si Kucing" 
+                             class="rounded-lg shadow-md w-full h-auto object-cover">
+                    </div>
+                    <div class="w-full md:w-2/3">
+                        <p class="text-gray-700 leading-relaxed text-base md:text-lg">
+                            Di Scratch, kita menggerakkan karakter yang disebut <strong>Sprite</strong> (biasanya gambar kucing) di atas panggung (<strong>Stage</strong>) menggunakan blok kode.
+                        </p>
+                        <ul class="list-disc list-inside mt-3 text-gray-600 space-y-1 text-base">
+                            <li><strong>Blok Kejadian (Events):</strong> Kapan kode dimulai? Contoh: <code>Saat bendera hijau diklik</code>.</li>
+                            <li><strong>Blok Gerakan (Motion):</strong> Untuk menggerakkan Sprite. Contoh: <code>gerak 10 langkah</code>.</li>
+                            <li><strong>Blok Tampilan (Looks):</strong> Untuk mengubah tampilan atau memberi dialog. Contoh: <code>katakan "Halo!" selama 2 detik</code>.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- Tombol Kembali -->
+        <div class="text-center mt-12">
+            <a href="index.html" class="bg-blue-600 text-white font-medium py-3 px-6 rounded-lg hover:bg-blue-700 transition-colors">
+                ← Kembali ke Daftar Materi
+            </a>
+        </div>
+
+    </main>
+
+    <!-- ==== Footer (Bagian Bawah) ==== -->
+    <footer class="bg-gray-800 text-white text-center p-6 mt-12">
+        <p>&copy; 2025 - Website Pembelajaran TIK Kelas 7</p>
+    </footer>
+
+
+    <!-- 3. Ini adalah kode JavaScript untuk menu mobile -->
+    <script>
+        // Mengambil elemen tombol dan menu mobile
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        // Menambahkan fungsi 'click' pada tombol
+        menuBtn.addEventListener('click', () => {
+            // Ini akan menambah/menghapus kelas 'hidden'
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html>

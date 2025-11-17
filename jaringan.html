@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bab 6: Jaringan Komputer & Internet</title>
+    <!-- 1. Memuat Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+
+    <!-- ==== Navbar (Bagian Atas) ==== -->
+    <nav class="bg-blue-600 text-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold">Informatika Kelas 7</a>
+            
+            <!-- Menu untuk Desktop -->
+            <div class="hidden md:flex space-x-6">
+                <a href="index.html" class="hover:text-blue-200">Home</a>
+                <a href="index.html#semester1" class="hover:text-blue-200">Semester 1</a>
+                <a href="index.html#semester2" class="hover:text-blue-200">Semester 2</a>
+            </div>
+
+            <!-- Tombol Menu Mobile (Hamburger) -->
+            <button id="menu-btn" class="md:hidden focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- Menu Mobile (Tersembunyi Awalnya) -->
+        <div id="mobile-menu" class="md:hidden hidden px-6 pb-4 space-y-2">
+            <a href="index.html" class="block hover:text-blue-200">Home</a>
+            <a href="index.html#semester1" class="block hover:text-blue-200">Semester 1</a>
+            <a href="index.html#semester2" class="block hover:text-blue-200">Semester 2</a>
+        </div>
+    </nav>
+
+    <!-- ==== Konten Utama ==== -->
+    <main class="container mx-auto px-6 py-12">
+        
+        <!-- Judul Halaman Materi -->
+        <header class="mb-10">
+            <h1 class="text-4xl font-bold text-gray-800 mb-3">Bab 6: Jaringan Komputer & Internet 🌐</h1>
+            <p class="text-xl text-gray-600">
+                Pernah bertanya-tanya bagaimana HP-mu bisa terhubung ke HP temanmu untuk main game bareng? Atau bagaimana kamu bisa nonton YouTube? Jawabannya adalah **Jaringan**!
+            </p>
+            <p class="text-lg text-gray-600 mt-2">
+                "Jaringan" adalah saat dua atau lebih perangkat (seperti komputer atau HP) terhubung satu sama lain untuk berbagi data atau sumber daya (seperti printer).
+            </p>
+        </header>
+
+        <!-- Garis Pemisah -->
+        <hr class="border-gray-300 mb-10">
+
+        <div class="space-y-10">
+
+            <!-- 1. Jaringan Lokal (LAN) -->
+            <section class="bg-white p-6 md:p-8 rounded-lg shadow-lg">
+                <h2 class="text-2xl md:text-3xl font-bold text-blue-700 mb-4">A. Jaringan Lokal (LAN)</h2>
+                <div class="flex flex-col md:flex-row md:space-x-8 items-center">
+                    <div class="w-full md:w-1/3 mb-4 md:mb-0 flex-shrink-0">
+                        <img src="https://www.idn.id/wp-content/uploads/2022/07/image-101.png" 
+                             alt="Gambar placeholder jaringan LAN" 
+                             class="rounded-lg shadow-md w-full h-auto object-cover">
+                    </div>
+                    <div class="w-full md:w-2/3">
+                        <p class="text-gray-700 leading-relaxed text-base md:text-lg">
+                            Jaringan Lokal atau <strong>LAN (Local Area Network)</strong> adalah jaringan komputer dalam area yang kecil dan terbatas.
+                        </p>
+                        <p class="text-gray-700 leading-relaxed text-base md:text-lg mt-2">
+                            Tujuannya adalah untuk menghubungkan perangkat di satu lokasi agar bisa berbagi file atau printer.
+                        </p>
+                        <ul class="list-disc list-inside mt-3 text-gray-600 space-y-1 text-base">
+                            <li><strong>Contoh:</strong> Jaringan di Laboratorium Komputer sekolahmu.</li>
+                            <li><strong>Contoh Lain:</strong> Jaringan Wi-Fi di rumahmu (HP, Laptop, TV terhubung ke satu router).</li>
+                            <li><strong>Alat:</strong> Biasanya menggunakan kabel LAN atau sinyal <strong>Wi-Fi</strong> dari <strong>Router</strong>.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. Internet -->
+            <section class="bg-white p-6 md:p-8 rounded-lg shadow-lg">
+                <h2 class="text-2xl md:text-3xl font-bold text-blue-700 mb-4">B. Internet (Jaringan Global)</h2>
+                <div class="flex flex-col md:flex-row md:space-x-8 items-center">
+                    <div class="w-full md:w-1/3 mb-4 md:mb-0 flex-shrink-0">
+                        <img src="https://png.pngtree.com/background/20231016/original/pngtree-global-network-internet-worldmap-computer-photo-picture-image_5564261.jpg" 
+                             alt="Gambar placeholder peta internet global" 
+                             class="rounded-lg shadow-md w-full h-auto object-cover">
+                    </div>
+                    <div class="w-full md:w-2/3">
+                        <p class="text-gray-700 leading-relaxed text-base md:text-lg">
+                            <strong>Internet</strong> (singkatan dari <i>Interconnected Network</i>) adalah "jaringannya jaringan". Ini adalah kumpulan miliaran jaringan LAN dan perangkat dari seluruh dunia yang saling terhubung.
+                        </p>
+                        <p class="text-gray-700 leading-relaxed text-base md:text-lg mt-2">
+                            Internet adalah jaringan publik raksasa yang memungkinkan kamu mengakses informasi (website) atau berkomunikasi (email, chat) dengan siapa pun di dunia.
+                        </p>
+                        <p class="text-gray-600 mt-3 text-base">
+                            <strong>Bagaimana cara terhubung?</strong> Kamu perlu "langganan" ke <strong>ISP (Internet Service Provider)</strong>.
+                            <br>
+                            <em>Contoh ISP: Telkomsel, IndiHome, XL, Tri, dsb.</em>
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. Mesin Pencari (Search Engine) -->
+            <section class="bg-white p-6 md:p-8 rounded-lg shadow-lg">
+                <h2 class="text-2xl md:text-3xl font-bold text-blue-700 mb-4">C. Menjelajahi Internet: Mesin Pencari</h2>
+                <div class="flex flex-col md:flex-row md:space-x-8 items-center">
+                    <div class="w-full md:w-1/3 mb-4 md:mb-0 flex-shrink-0">
+                        <img src="data:image/jpeg;base64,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" 
+                             alt="Gambar placeholder mesin pencari" 
+                             class="rounded-lg shadow-md w-full h-auto object-cover">
+                    </div>
+                    <div class="w-full md:w-2/3">
+                        <p class="text-gray-700 leading-relaxed text-base md:text-lg">
+                            Internet itu super besar. Untuk menemukan informasi di dalamnya, kita butuh alat bantu yang disebut <strong>Mesin Pencari (Search Engine)</strong>.
+                        </p>
+                        <p class="text-gray-700 leading-relaxed text-base md:text-lg mt-2">
+                            Kamu membuka mesin pencari ini menggunakan <strong>Peramban Web (Browser)</strong> yang sudah kita pelajari di Bab 5.
+                        </p>
+                        <ul class="list-disc list-inside mt-3 text-gray-600 space-y-1 text-base">
+                            <li><strong>Tugasnya:</strong> Membantumu mencari website, gambar, atau video berdasarkan kata kunci.</li>
+                            <li><strong>Contoh Paling Populer:</strong> <strong>Google</strong>.</li>
+                            <li><strong>Contoh Lain:</strong> Bing, DuckDuckGo.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- Tombol Kembali -->
+        <div class="text-center mt-12">
+            <a href="index.html" class="bg-blue-600 text-white font-medium py-3 px-6 rounded-lg hover:bg-blue-700 transition-colors">
+                ← Kembali ke Daftar Materi
+            </a>
+        </div>
+
+    </main>
+
+    <!-- ==== Footer (Bagian Bawah) ==== -->
+    <footer class="bg-gray-800 text-white text-center p-6 mt-12">
+        <p>&copy; 2025 - Website Pembelajaran TIK Kelas 7</p>
+    </footer>
+
+
+    <!-- 3. Ini adalah kode JavaScript untuk menu mobile -->
+    <script>
+        // Mengambil elemen tombol dan menu mobile
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        // Menambahkan fungsi 'click' pada tombol
+        menuBtn.addEventListener('click', () => {
+            // Ini akan menambah/menghapus kelas 'hidden'
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html>

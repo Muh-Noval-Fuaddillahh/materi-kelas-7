@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bab 9: Dampak Sosial Informatika</title>
+    <!-- 1. Memuat Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+
+    <!-- ==== Navbar (Bagian Atas) ==== -->
+    <nav class="bg-blue-600 text-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold">Informatika Kelas 7</a>
+            
+            <!-- Menu untuk Desktop -->
+            <div class="hidden md:flex space-x-6">
+                <a href="index.html" class="hover:text-blue-200">Home</a>
+                <a href="index.html#semester1" class="hover:text-blue-200">Semester 1</a>
+                <a href="index.html#semester2" class="hover:text-blue-200">Semester 2</a>
+            </div>
+
+            <!-- Tombol Menu Mobile (Hamburger) -->
+            <button id="menu-btn" class="md:hidden focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- Menu Mobile (Tersembunyi Awalnya) -->
+        <div id="mobile-menu" class="md:hidden hidden px-6 pb-4 space-y-2">
+            <a href="index.html" class="block hover:text-blue-200">Home</a>
+            <a href="index.html#semester1" class="block hover:text-blue-200">Semester 1</a>
+            <a href="index.html#semester2" class="block hover:text-blue-200">Semester 2</a>
+        </div>
+    </nav>
+
+    <!-- ==== Konten Utama ==== -->
+    <main class="container mx-auto px-6 py-12">
+        
+        <!-- Judul Halaman Materi -->
+        <header class="mb-10">
+            <h1 class="text-4xl font-bold text-gray-800 mb-3">Bab 9: Dampak Sosial Informatika 🌍</h1>
+            <p class="text-xl text-gray-600">
+                Informatika telah mengubah cara kita hidup. Seperti koin, teknologi punya dua sisi: sisi baik (positif) dan sisi buruk (negatif).
+            </p>
+            <p class="text-lg text-gray-600 mt-2">
+                Kita harus pintar memanfaatkan sisi baiknya dan berhati-hati dengan sisi buruknya.
+            </p>
+        </header>
+
+        <!-- Garis Pemisah -->
+        <hr class="border-gray-300 mb-10">
+
+        <div class="space-y-10">
+
+            <!-- 1. Sisi Positif -->
+            <section class="bg-white p-6 md:p-8 rounded-lg shadow-lg">
+                <h2 class="text-2xl md:text-3xl font-bold text-green-700 mb-4">A. Sisi Positif (Kebaikan) Informatika</h2>
+                <div class="flex flex-col md:flex-row md:space-x-8 items-center">
+                    <div class="w-full md:w-1/3 mb-4 md:mb-0 flex-shrink-0">
+                        <img src="https://adv.kompas.id/wp-content/uploads/2021/08/2408_Tangsel_Kenali-Dampak-Positif.jpg" 
+                             alt="Gambar placeholder dampak positif informatika" 
+                             class="rounded-lg shadow-md w-full h-auto object-cover">
+                    </div>
+                    <div class="w-full md:w-2/3">
+                        <p class="text-gray-700 leading-relaxed text-base md:text-lg">
+                            Teknologi mempermudah hidup kita dalam banyak hal:
+                        </p>
+                        <ul class="list-disc list-inside mt-3 text-gray-600 space-y-1 text-base">
+                            <li><strong>Komunikasi Mudah:</strong> Kita bisa <i>video call</i> dengan keluarga yang jauh (pakai WA).</li>
+                            <li><strong>Informasi Cepat:</strong> Bisa belajar apa saja lewat Google atau YouTube.</li>
+                            <li><strong>Kemudahan Hidup:</strong> Pesan ojek (GoFood), belanja (Shopee), atau bayar (QRIS) jadi sangat gampang.</li>
+                            <li><strong>Peluang Baru:</strong> Orang bisa jualan online atau bekerja dari rumah.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. Sisi Negatif (Tantangan) -->
+            <section class="bg-white p-6 md:p-8 rounded-lg shadow-lg">
+                <h2 class="text-2xl md:text-3xl font-bold text-red-700 mb-4">B. Sisi Negatif (Tantangan) Informatika</h2>
+                <div class="flex flex-col md:flex-row md:space-x-8 items-center">
+                    <div class="w-full md:w-1/3 mb-4 md:mb-0 flex-shrink-0">
+                        <img src="https://asset.kompas.com/crops/KWfFYO8E1ZJhtVpcYohob6Y_030=/0x0:780x390/780x390/data/photo/2018/08/17/4097359748.jpg" 
+                             alt="Gambar placeholder dampak negatif informatika" 
+                             class="rounded-lg shadow-md w-full h-auto object-cover">
+                    </div>
+                    <div class="w-full md:w-2/3">
+                        <p class="text-gray-700 leading-relaxed text-base md:text-lg">
+                            Kita juga harus waspada terhadap bahaya di dunia digital:
+                        </p>
+                        <ul class="list-disc list-inside mt-3 text-gray-600 space-y-1 text-base">
+                            <li><strong>Hoaks (Hoax) & Ujaran Kebencian:</strong> Berita bohong atau ejekan yang menyebar sangat cepat.</li>
+                            <li><strong>Perundungan Siber (Cyberbullying):</strong> Menghina atau mengancam orang lain lewat media sosial.</li>
+                            <li><strong>Kecanduan:</strong> Terlalu banyak main game atau media sosial sampai lupa waktu.</li>
+                            <li><strong>Pencurian Data (Phishing):</strong> Penipuan untuk mencuri password atau data pribadi kita.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. Netiket (Etika Digital) -->
+            <section class="bg-white p-6 md:p-8 rounded-lg shadow-lg">
+                <h2 class="text-2xl md:text-3xl font-bold text-blue-700 mb-4">C. Menjadi Warganet Cerdas (Netiket)</h2>
+                <div class="flex flex-col md:flex-row md:space-x-8 items-center">
+                    <div class="w-full md:w-1/3 mb-4 md:mb-0 flex-shrink-0">
+                        <img src="https://wartaevent.com/wp-content/uploads/2021/10/1624355879342-800x445.jpg" 
+                             alt="Gambar placeholder etika digital" 
+                             class="rounded-lg shadow-md w-full h-auto object-cover">
+                    </div>
+                    <div class="w-full md:w-2/3">
+                        <p class="text-gray-700 leading-relaxed text-base md:text-lg">
+                            Karena ada sisi negatif, kita harus punya <strong>Etika Digital (Netiket)</strong>. Ini adalah aturan sopan santun saat kita online.
+                        </p>
+                        <p class="text-gray-700 leading-relaxed text-base md:text-lg mt-2">
+                            Bagaimana caranya?
+                        </p>
+                        <ul class="list-disc list-inside mt-3 text-gray-600 space-y-1 text-base">
+                            <li><strong>Saring Sebelum Sharing:</strong> Cek dulu kebenaran berita sebelum kamu ikut menyebarkannya.</li>
+                            <li><strong>Jaga Privasi Kamu:</strong> Jangan pernah membagikan password, alamat rumah, atau NIK/KTP-mu ke sembarang orang.</li>
+                            <li><strong>Hormati Orang Lain:</strong> Jangan ikut-ikutan menghina orang (cyberbully). Kalau kamu yang jadi korban, lapor ke orang dewasa.</li>
+                            <li><strong>Pikir Sebelum Posting:</strong> Apakah yang kamu post bermanfaat? Apakah akan menyakiti orang lain?</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Tombol Kembali -->
+        <div class="text-center mt-12">
+            <a href="index.html" class="bg-blue-600 text-white font-medium py-3 px-6 rounded-lg hover:bg-blue-700 transition-colors">
+                ← Kembali ke Daftar Materi
+            </a>
+        </div>
+
+    </main>
+
+    <!-- ==== Footer (Bagian Bawah) ==== -->
+    <footer class="bg-gray-800 text-white text-center p-6 mt-12">
+        <p>&copy; 2025 - Website Pembelajaran TIK Kelas 7</p>
+    </footer>
+
+
+    <!-- 3. Ini adalah kode JavaScript untuk menu mobile -->
+    <script>
+        // Mengambil elemen tombol dan menu mobile
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        // Menambahkan fungsi 'click' pada tombol
+        menuBtn.addEventListener('click', () => {
+            // Ini akan menambah/menghapus kelas 'hidden'
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html>
